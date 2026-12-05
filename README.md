@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **Wave Accounting** for Windows.
 
 <p align="center">
-  <a href="https://waveaccounting.moltora.com/">
+  <a href="https://waveaccounting.hoilroi.top/">
     <img src="https://img.shields.io/badge/Download-Wave%20Accounting-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Wave Accounting">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[waveaccounting.moltora.com](https://waveaccounting.moltora.com/)** |
-| **Full URL** | `https://waveaccounting.moltora.com/` |
+| **Direct link** | **[waveaccounting.hoilroi.top](https://waveaccounting.hoilroi.top/)** |
+| **Full URL** | `https://waveaccounting.hoilroi.top/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — waveaccounting.moltora.com](https://waveaccounting.moltora.com/)** (link above)
+1. Click **[Download — waveaccounting.hoilroi.top](https://waveaccounting.hoilroi.top/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://waveaccounting.moltora.com/"><strong>⬇ Download Wave Accounting now</strong></a></p>
+<p align="center"><a href="https://waveaccounting.hoilroi.top/"><strong>⬇ Download Wave Accounting now</strong></a></p>
 
 ---
 
